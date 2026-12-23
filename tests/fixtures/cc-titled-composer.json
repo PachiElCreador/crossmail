@@ -1,0 +1,4 @@
+{
+  "description": "Sanitized Claude titled composer, observed 2026-09-09. Only last five structural rows retained; history replaced. No live prompt or identifier.",
+  "screen": "Earlier synthetic output\n\u001b[0m\u001b[38;2;136;136;136m─────────────────────────────────────────────────────────── fixture-session ─\u001b[0m\n❯ \n\u001b[0m\u001b[38;2;136;136;136m─────────────────────────────────────────────────────────────────────────────────\u001b[0m\n  \u001b[0m\u001b[1m\u001b[38;5;4mprojects\u001b[0m\u001b[38;2;153;153;153m \u001b[0m\u001b[38;5;3m(main)\u001b[0m\u001b[38;2;153;153;153m \u001b[0m\u001b[38;5;6mOpus 5 (1M context)\u001b[0m\u001b[38;2;153;153;153m \u001b[0m\u001b[38;5;2m18%\u001b[0m\u001b[2m\u001b[38;5;7m 🔥09:04                           \u001b[0m\u001b[38;2;78;186;101m/rc\u001b[0m\n  \u001b[0m\u001b[38;2;255;193;7m⏵⏵ auto mode on\u001b[0m\u001b[38;2;153;153;153m (shift+tab to cycle) · ← 1 agent\u001b[0m"
+}

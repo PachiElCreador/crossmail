@@ -1,0 +1,176 @@
+/* Accent and surface choices are independent of harness and delivery colors. */
+.studio,
+.swatch {
+  --bg: #141415;
+  --rail: #1b1b1d;
+  --panel: #19191b;
+  --field: #222225;
+  --line: #303034;
+  --muted: #acacb4;
+  --text: #f3f3f5;
+  --hover: #27272b;
+  --accent: #b7a6ff;
+  --button: #7652d6;
+  --button-hover: #6845c3;
+  --on-button: #fff;
+  --active: #332d48;
+  --active-label: #e1d9ff;
+  --dot: #a691ff;
+  --mark-top: #a18aff;
+  --mark-base: #663bcc;
+  --mark-ink: #fff;
+  --mark-fold: #ded4ff;
+}
+[data-theme='original'] {
+  --bg: #101116;
+  --rail: #14151b;
+  --panel: #121319;
+  --field: #191a22;
+  --line: #292b34;
+  --muted: #a0a3b2;
+  --text: #eeeff6;
+  --hover: #23252f;
+  --accent: #a8a9ff;
+  --button: #5555d8;
+  --button-hover: #5f60db;
+  --active: #2b2b43;
+  --active-label: #d5d6ff;
+  --dot: #9393ff;
+  --mark-top: #8b98ff;
+  --mark-base: #4d50ee;
+  --mark-fold: #9ffff0;
+}
+[data-theme='apricot'] {
+  --bg: #181514;
+  --rail: #211c1a;
+  --panel: #1d1917;
+  --field: #292321;
+  --line: #39312d;
+  --muted: #bbafa8;
+  --text: #faf3ec;
+  --hover: #302823;
+  --accent: #ffb48c;
+  --button: #ffad7b;
+  --button-hover: #ffc29c;
+  --on-button: #351c11;
+  --active: #472e25;
+  --active-label: #ffd6bd;
+  --dot: #ff995f;
+  --mark-top: #ffd2a3;
+  --mark-base: #ff8756;
+  --mark-ink: #502219;
+  --mark-fold: #a43e21;
+}
+[data-theme='sage'] {
+  --bg: #111715;
+  --rail: #18201c;
+  --panel: #151d19;
+  --field: #202a24;
+  --line: #303c35;
+  --muted: #a9b9af;
+  --text: #edf5ee;
+  --hover: #26332b;
+  --accent: #b0dc9e;
+  --button: #add598;
+  --button-hover: #c4e9b0;
+  --on-button: #172b14;
+  --active: #2c402e;
+  --active-label: #d3efc8;
+  --dot: #a2d792;
+  --mark-top: #dbf6bc;
+  --mark-base: #87bf82;
+  --mark-ink: #1b3924;
+  --mark-fold: #457244;
+}
+[data-theme='silver'] {
+  --bg: #0e0e0e;
+  --rail: #171717;
+  --panel: #141414;
+  --field: #212121;
+  --line: #333;
+  --muted: #aaa;
+  --text: #f2f2f2;
+  --hover: #272727;
+  --accent: #ddd;
+  --button: #e9e9e9;
+  --button-hover: #fff;
+  --on-button: #181818;
+  --active: #333;
+  --active-label: #f5f5f5;
+  --dot: #eee;
+  --mark-top: #fff;
+  --mark-base: #bdbdbd;
+  --mark-ink: #222;
+  --mark-fold: #666;
+}
+[data-theme='lagoon'] {
+  --bg: #101214;
+  --rail: #16191b;
+  --panel: #141719;
+  --field: #1c2023;
+  --line: #24292d;
+  --muted: #a4afb6;
+  --text: #eff3f5;
+  --hover: #20262a;
+  --accent: #85cef4;
+  --button: #116793;
+  --button-hover: #1676a3;
+  --active: #223642;
+  --active-label: #d5edff;
+  --dot: #76cfff;
+  --mark-top: #3eafd2;
+  --mark-base: #12639b;
+  --mark-fold: #9ffff0;
+}
+.studio {
+  --secondary: color-mix(in srgb, var(--text) 70%, var(--bg));
+  --body: color-mix(in srgb, var(--text) 88%, var(--bg));
+  --edge: color-mix(in srgb, var(--text) 18%, var(--bg));
+  --focus: color-mix(in srgb, var(--accent) 75%, var(--bg));
+  --chip: color-mix(in srgb, var(--text) 11%, var(--rail));
+  --veil: color-mix(in srgb, var(--rail) 97%, transparent);
+  accent-color: var(--accent);
+  caret-color: var(--accent);
+  scrollbar-color: var(--edge) transparent;
+}
+.studio :focus-visible {
+  outline-color: var(--accent);
+}
+.studio ::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+.studio .brand .studio-mark {
+  width: 30px;
+  height: 30px;
+}
+@media (max-width: 480px) {
+  .studio header .new {
+    font-size: 0;
+    gap: 0;
+    padding: 8px;
+    flex-shrink: 0;
+  }
+  .studio header .new svg {
+    width: 16px;
+  }
+  .studio header .new:after {
+    content: 'New';
+    font-size: 12px;
+    margin-left: 5px;
+  }
+  .studio header .session-title {
+    display: none;
+  }
+  .studio header .session-title + .space {
+    flex: 1;
+  }
+  .studio header svg:has(+ .session-title) {
+    display: none;
+  }
+}
+@media (max-width: 355px) {
+  .studio header .new:after {
+    display: none;
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "description": "Sanitized real 66-column Claude capture. Its compact statusline has a folder/session label, percentage and cache time, with /rc on a separate row; it does not display a model.",
+  "screen": "Earlier synthetic output\n\u001b[0m\u001b[38;2;136;136;136m───────────────────────────────────────────────────────────────\u001b[0m\n❯ \n\u001b[0m\u001b[38;2;136;136;136m───────────────────────────────────────────────────────────────\u001b[0m\n  \u001b[0m\u001b[1mopus-library-fixture-0000\u001b[0m 21%\u001b[2m\u001b[38;5;7m 🔥14:28\u001b[0m\n  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent\n                                                          /rc"
+}

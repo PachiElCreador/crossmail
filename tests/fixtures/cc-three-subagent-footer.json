@@ -1,0 +1,4 @@
+{
+ "screen": "fixture output\n──────────────────── Fixture ─\n❯ \n────────────────────────────────────────\n  agents (main) Opus 5.5 [████░░░░░░] 36% 🔥08:16\n  ⏵⏵ auto mode on · 3 shells · ← 2 agents\n\n  ⏺ main\n  ◯ general-purpose  Idle waiter one           57s · ↓ 62.1k tokens\n  ◯ general-purpose  Idle waiter two           57s · ↓ 62.0k tokens\n  ◯ general-purpose  Idle waiter three         57s · ↓ 68.5k tokens\n",
+ "source": "Observed idle Claude Code footer 2026-10-20 07:16:49 (three Haiku subagents running sleep); footer rows verbatim, no transcript or composer content"
+}

@@ -1,0 +1,5 @@
+{
+ "source": "AGY 1.6.x in Herdr, 2026-12-22: idle, empty prompt, one background task.",
+ "minimization": "Only the prompt, the task row and the footer; the conversation above is removed.",
+ "screen": "\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[38;2;122;162;247m>\u001b[0m\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────────────────────────\u001b[0m\n  \u001b[0m\u001b[38;2;224;175;104m●\u001b[0m [03:22:05] \u001b[0m\u001b[38;2;122;162;247mpython3 -m http.server 4179 --bind 127.0.0.1 --...\u001b[0m \u001b[0m\u001b[38;2;224;175;104mrunning\u001b[0m\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[38;2;126;134;173m? for shortcuts\u001b[0m          \u001b[0m\u001b[38;2;255;158;100mauto\u001b[0m\u001b[38;2;126;134;173m · Gemini Neon · medium · 1 task(s) · /tasks\u001b[0m\n"
+}

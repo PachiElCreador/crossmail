@@ -1,0 +1,71 @@
+import { chromium } from 'playwright-core'
+import { mkdirSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { pathToFileURL } from 'node:url'
+
+const dir = resolve(process.env.OUT || 'dist/check')
+mkdirSync(dir, { recursive: true })
+const browser = await chromium.launch({ executablePath: process.env.CHROME })
+const viewport = { width: 1440, height: 940 }
+const context = await browser.newContext({ viewport, recordVideo: { dir, size: viewport } })
+const page = await context.newPage()
+const pause = (ms) => page.waitForTimeout(ms) // Reading time in the exported screen recording.
+const button = (name) => page.getByRole('button', { name, exact: true }).first()
+page.setDefaultTimeout(5000)
+try {
+  await page.goto(pathToFileURL(resolve('dist/index.html')).href + '#office')
+  await page.waitForSelector('.floor')
+  await page.evaluate(() => document.fonts.ready)
+  await pause(1950)
+  await button('Replay meeting').click()
+  await page.mouse.move(5, 5)
+  await page.waitForSelector('.meeting-caption', { timeout: 7000 })
+  await page.waitForSelector('.meeting-caption', { state: 'hidden', timeout: 14000 })
+  await page.waitForSelector('.walking', { state: 'hidden', timeout: 7000 })
+  await pause(1200)
+  await button('Open CSV export').click()
+  await pause(1300)
+  await page.locator('.desk').nth(1).hover()
+  await pause(1400)
+  await page.locator('.desk').nth(1).click()
+  await button('Fox').click()
+  await pause(1300)
+  await button('Office').click()
+  await pause(1300)
+  await page.locator('.decision').first().click()
+  await page.locator('textarea').pressSequentially('Yes, keep the accents on screen.', { delay: 47 })
+  await page.keyboard.press('Enter')
+  await pause(1450)
+  await button('Office').click()
+  await pause(1150)
+  await button('New message').click()
+  for (let i = 0; i < 3; i++) await page.locator('dialog .choice').nth(i).click()
+  await page.locator('.format').selectOption('private')
+  await page
+    .locator('dialog textarea')
+    .pressSequentially('Which layout would you keep, and why?', { delay: 45 })
+  await pause(1400)
+  await page.locator('dialog .submit').click()
+  await pause(1550)
+  await button('Close').click()
+  await page.locator('.rail button:has-text("Messages")').click()
+  await page.locator('.batch-item').last().click()
+  await pause(1800)
+  await page.locator('.response label').first().click()
+  await page.locator('.response label').last().click()
+  await button('Bring to table').click()
+  await pause(2200)
+  await button('Create room and share').click()
+  await pause(2000)
+  await button('Office').click()
+  await page.mouse.move(10, 10)
+  await pause(1800)
+} finally {
+  await context.close()
+  const video = page.video()
+  if (video) {
+    await video.saveAs(resolve(dir, 'tour.webm'))
+    await video.delete()
+  }
+  await browser.close()
+}

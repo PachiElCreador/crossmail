@@ -1,0 +1,4 @@
+{
+  "description": "Sanitized real 90-column Claude capture. The compact statusline still omits the model; /rc appears inline. Width alone did not restore the model in the later274-column observation.",
+  "screen": "Earlier synthetic output\n\u001b[0m\u001b[38;2;136;136;136m───────────────────────────────────────────────────────────────────────────────────────\u001b[0m\n❯ \n\u001b[0m\u001b[38;2;136;136;136m───────────────────────────────────────────────────────────────────────────────────────\u001b[0m\n  \u001b[0m\u001b[1mopus-library-fixture-0000\u001b[0m 21%\u001b[2m\u001b[38;5;7m 🔥14:28                                            \u001b[0m\u001b[38;2;78;186;101m/rc\u001b[0m\n  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent"
+}

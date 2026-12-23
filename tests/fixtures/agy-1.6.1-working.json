@@ -1,0 +1,5 @@
+{
+  "source": "Herdr 0.9.5 / AGY 1.6.1, read-only visible ANSI capture while working, 2026-12-21",
+  "minimization": "Trailing 6 rows (spinner, tip, empty framed composer, 'esc to cancel ... auto · Gemini Neon · xhigh').",
+  "screen": "\u001b[0m\u001b[38;2;65;72;104m────────────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[1m\u001b[38;2;122;162;247m> historical message\u001b[0m\n\n⣾  \u001b[0m\u001b[38;2;122;162;247mRunni\u001b[0m\u001b[38;2;126;134;173mng command...\u001b[0m\n\u001b[0m\u001b[38;2;126;134;173m└ Tip: Press ctrl+r to review pending artifacts.\u001b[0m\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[38;2;122;162;247m>\u001b[0m\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[38;2;126;134;173mesc to cancel                                  \u001b[0m\u001b[38;2;255;158;100mauto\u001b[0m\u001b[38;2;126;134;173m · Gemini Neon · xhigh\u001b[0m\n"
+}

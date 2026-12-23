@@ -1,0 +1,28 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.11", "3.13"]
+        include:
+          - { os: macos-latest, python: "3.13" }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      UV_PYTHON: ${{ matrix.python }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uvx ruff@0.17.8 check src tests examples studio/bridge studio/tests && uvx ruff@0.17.8 format --check src tests examples
+      - run: uv run --frozen python -m unittest discover -s tests
+      - run: uv run --frozen python -m unittest discover -s studio/tests
+      - run: uv run --frozen python tests/mutants.py
+      - run: uv run --frozen python examples/first-delivery.py

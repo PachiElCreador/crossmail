@@ -1,0 +1,108 @@
+.live .file-list {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 6px;
+  margin-block: 8px;
+}
+.live .file-item {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  width: min(100%, 318px);
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--panel);
+}
+.live .file-preview {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  text-align: left;
+  padding: 8px 10px;
+  min-width: 0;
+  gap: 9px;
+}
+.live .file-preview > svg {
+  color: var(--accent);
+  flex: none;
+  width: 19px;
+  height: 19px;
+}
+.live .file-preview > span {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+.live .file-preview b,
+.live .file-preview small {
+  font-size: 12px;
+  line-height: 1.35;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.live .file-preview small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.live .file-remove,
+.live .file-add {
+  display: inline-flex;
+  height: 28px;
+  min-width: 28px;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  border-radius: 6px;
+  flex: none;
+  gap: 4px;
+}
+.live .file-remove {
+  margin-right: 4px;
+}
+.live .file-remove svg {
+  width: 14px;
+}
+.live .file-add svg {
+  width: 16px;
+}
+.live :is(.file-add, .file-preview, .file-remove):hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--text);
+}
+.live .file-preview:focus-visible {
+  outline-offset: -3px;
+}
+.live .composer .file-list {
+  margin-block: 0 8px;
+  max-height: clamp(64px, 17dvh, 172px);
+  overflow: auto;
+  padding-inline-end: 2px;
+}
+.live .composer .file-item {
+  width: 100%;
+}
+.live .files-error {
+  font-size: 12px;
+  margin: 4px 0 10px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.live .files-disclosure {
+  margin: 8px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.live .files-disclosure strong {
+  color: var(--body);
+}
+@media (max-width: 950px) {
+  .live .thread .compose-foot:has(.file-add) .audience {
+    display: none;
+  }
+  .live .file-add span {
+    display: none;
+  }
+}

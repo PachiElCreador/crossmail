@@ -1,0 +1,5 @@
+{
+  "source": "Herdr 0.9.5 / AGY 1.6.1, read-only visible ANSI capture in isolated nested Herdr session, 2026-12-21",
+  "minimization": "Trailing 7 rows with synthetic two-line draft.",
+  "screen": " \u001b[0m\u001b[38;2;224;175;104m┃\u001b[0m efficient, fast tasks.\n \u001b[0m\u001b[38;2;224;175;104m┃\u001b[0m \u001b[0m\u001b[38;2;126;134;173mesc to dismiss\u001b[0m\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────\u001b[0m\n\u001b[0m\u001b[38;2;122;162;247m>\u001b[0m PRIVATE-DRAFT\n  second line\n\u001b[0m\u001b[38;2;65;72;104m─────────────────────────────────────────────────────\u001b[0m\n                           \u001b[0m\u001b[38;2;255;158;100mauto\u001b[0m\u001b[38;2;126;134;173m · Gemini Neon · xhigh\u001b[0m\n"
+}

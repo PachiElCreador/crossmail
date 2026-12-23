@@ -1,0 +1,18 @@
+{
+  "crossmail": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "crossmail-agy-hook",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "crossmail-agy-hook",
+        "timeout": 10
+      }
+    ]
+  }
+}

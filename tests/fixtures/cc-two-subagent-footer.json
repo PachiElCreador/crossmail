@@ -1,0 +1,4 @@
+{
+  "screen": "fixture output\n──────────────────── Fixture ─\n❯ \n────────────────────────────────────────\nfixture (lane) Opus 5.5 61%\n⏵⏵ auto mode on · 7 shells · ← 1 agent\n⏺ main\n◯ implementer  Restoring sample.md and appending a section  1h 56m 44s · ↓ 483.2k tokens\n◯ implementer  Staging the CSV exporter and its catalogs.  1h 6m 54s · ↓ 339.9k tokens\n",
+  "source": "Sanitized observed Claude Code footer 2026-10-19; no transcript or composer content"
+}

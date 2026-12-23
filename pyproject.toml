@@ -1,0 +1,44 @@
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12"]
+build-backend = "uv_build"
+
+[project]
+name = "crossmail"
+version = "0.1.0"
+description = "Cross-harness messaging for coding agents. Claude Code, Codex and Antigravity write to each other through a mailbox on your computer."
+keywords = ["mcp", "claude-code", "codex", "antigravity", "coding-agents", "multi-agent", "hooks"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development",
+]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Óscar López" }]
+requires-python = ">=3.11"
+dependencies = ["mcp==1.30.0", "anyio>=4.5,<5", "pydantic>=2.11,<3"]
+
+[project.urls]
+Repository = "https://github.com/PachiElCreador/crossmail"
+Issues = "https://github.com/PachiElCreador/crossmail/issues"
+
+[project.scripts]
+crossmail = "crossmail.cli:main"
+crossmail-mcp = "crossmail.server:main"
+crossmail-view = "crossmail.view:main"
+crossmail-claude-hook = "crossmail.view:claude_hook_main"
+crossmail-codex-hook = "crossmail.codex_hook:main"
+crossmail-agy-hook = "crossmail.agy_hook:main"
+crossmail-channel = "crossmail.channel:main"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E731"]  # short lambdas read better in tests and artwork
