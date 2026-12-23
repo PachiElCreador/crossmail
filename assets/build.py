@@ -243,9 +243,16 @@ def main():
     ap.add_argument("--font", required=True)
     a = ap.parse_args()
     paths, width = wordmark(a.name, a.font, 92)
+    # The app's icon, drawn by studio/scripts/art.mjs. It lines up with the tall letters.
+    mark = (OUT / "mark.svg").read_text().split(">", 1)[1].rsplit("</svg>", 1)[0].strip()
     for theme, c in THEMES.items():
         (OUT / f"logo-{theme}.svg").write_text(
-            svg(width, 116, a.name, f'<g fill="{c["ink"]}" transform="translate(0 92)">{paths}</g>')
+            svg(
+                width + 120,
+                116,
+                a.name,
+                f'<g transform="translate(0 10)">{mark}</g><g fill="{c["ink"]}" transform="translate(120 92)">{paths}</g>',
+            )
         )
         for lang, words in WORDS.items():
             suffix = "" if lang == "en" else f"-{lang}"
