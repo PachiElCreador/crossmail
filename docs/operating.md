@@ -9,11 +9,12 @@ next regular turn; an FYI never requests a wake unless it answers the receiver's
 
 ## Update
 
-Install as described in the [install guide](./install.md). To move to another version, install it again and restart the
-agents, because a running MCP server keeps the old code in memory:
+Install as described in the [install guide](./install.md). After an update, restart the agents, because a running
+MCP server keeps the old code in memory:
 
 ```sh
-uv tool install --force "git+https://github.com/PachiElCreador/crossmail@COMMIT"
+uv tool upgrade crossmail
+uv tool install --force "git+https://github.com/PachiElCreador/crossmail@COMMIT"   # an unreleased commit instead
 ```
 
 ## Select the mailbox

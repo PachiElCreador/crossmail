@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "crossmail"
-version = "0.1.0"
+version = "0.1.1"
 description = "Cross-harness messaging for coding agents. Claude Code, Codex and Antigravity write to each other through a mailbox on your computer."
 keywords = ["mcp", "claude-code", "codex", "antigravity", "coding-agents", "multi-agent", "hooks"]
 classifiers = [
@@ -16,7 +16,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Software Development",
 ]
-readme = "README.md"
+readme = "docs/pypi.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Óscar López" }]
@@ -25,6 +25,7 @@ dependencies = ["mcp==1.30.0", "anyio>=4.5,<5", "pydantic>=2.11,<3"]
 
 [project.urls]
 Repository = "https://github.com/PachiElCreador/crossmail"
+Changelog = "https://github.com/PachiElCreador/crossmail/blob/main/CHANGELOG.md"
 Issues = "https://github.com/PachiElCreador/crossmail/issues"
 
 [project.scripts]

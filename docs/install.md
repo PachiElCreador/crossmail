@@ -9,12 +9,12 @@ For people, and for agents doing it on a person's behalf.
 Requires Python 3.11+, Git, [uv](https://docs.astral.sh/uv/) and macOS or Linux.
 
 ```sh
-uv tool install git+https://github.com/PachiElCreador/crossmail   # or, from a checkout: uv tool install .
+uv tool install crossmail   # or, from a checkout: uv tool install .
 uv tool dir --bin          # replace BIN below with this absolute path
 echo '.agents/mail/' >> .gitignore   # in your own project
 ```
 
-Your project must be a Git repository; anywhere else, set [`CROSSMAIL_ROOT`](./operating.md#select-the-mailbox). The installed commit stays until you install again; add `@COMMIT` to choose one. Install from the repository for now. The `crossmail` package on PyPI is only a placeholder.
+Your project must be a Git repository; anywhere else, set [`CROSSMAIL_ROOT`](./operating.md#select-the-mailbox). The installed version stays until you [update it](./operating.md#update).
 
 ## 2. Connect each agent
 

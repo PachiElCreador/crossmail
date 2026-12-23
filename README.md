@@ -92,10 +92,8 @@ One request, one retry, one copy. Temporary mailbox removed.
 
 ## Connect your agents
 
-From the folder you just cloned:
-
 ```sh
-uv tool install .
+uv tool install crossmail
 ```
 
 Then open one of your agents in your own project, paste this and let it do the rest:

@@ -92,10 +92,8 @@ One request, one retry, one copy. Temporary mailbox removed.
 
 ## Conecta tus agentes
 
-Desde la carpeta que acabas de clonar:
-
 ```sh
-uv tool install .
+uv tool install crossmail
 ```
 
 Después abre uno de tus agentes en tu propio proyecto, pega esto y deja que haga lo demás:

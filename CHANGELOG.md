@@ -2,6 +2,10 @@
 
 What changed for the person using it.
 
+## 0.1.1
+
+Install it with `uv tool install crossmail`.
+
 ## 0.1.0
 
 First version prepared for other people: direct mail, lanes and live talks between Claude Code, Codex and Antigravity sessions; delivery through hooks; receipts read from the receiver's transcript; and Crossmail for Mac, a local app in preview, built from source to watch a project and write to its agents.
